@@ -1,0 +1,35 @@
+﻿# Build output directories
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.suo
+*.vscode/
+*.vs/
+
+# Database files
+*.db
+*.sqlite
+
+# Secrets / config
+appsettings.*.json
+secrets.json
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+packages/
+
+# JetBrains Rider
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
